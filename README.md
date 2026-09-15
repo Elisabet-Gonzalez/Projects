@@ -1,2 +1,2 @@
 # My Projects
-Well, this is the folder for my github projects, nothing too suprising tbh.
+Obviously, there is no much here right now, but there will be at some point :) 
